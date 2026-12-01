@@ -4,10 +4,8 @@
 
 <picture> <img align="right" src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Right_Side.gif?raw=true" width = 250px></picture>
 
-- :school: I am a Studient at I am a student of the Higher Vocational Training Program in Multiplatform Application Development, or MAD for short, at [IES Poeta Paco Molla](https://iespacomolla.es/).
-- :technologist: I love programming my own apps, websites, or software to improve my skills.
+- :technologist: I love programming my own apps, websites or software to improve my skills.
 - :desktop_computer: In my free time I like to challenge myself.
-- :student: I’m currently learning programming languages like `Java`, `JavaScript`, `python`. And also some frameworks such as `React` or `TailwindCSS`.
 <!--- :thinking: I’m currently open for a new `job opportunity`, this is [MY RESUME](http://lnkiy.in/Ahmed_Hossam_Resume).-->
 <!-- - :boom: You can visit [MY WEBSITE](https://cutt.ly/Ahmed_Hossam_Website).-->
 <br>
